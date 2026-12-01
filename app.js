@@ -1409,19 +1409,8 @@ document.getElementById('progressContainer').onclick = (e) => {
     audio.currentTime = p * audio.duration;
 };
 
-function positionChassisGoldTrim() {
-    const chassis = document.getElementById('chassisMain');
-    const trim = document.getElementById('chassisGoldTrim');
-    const controlsBar = document.querySelector('.controls-bar');
-    if (!chassis || !trim || !controlsBar) return;
-    const chassisRect = chassis.getBoundingClientRect();
-    const barRect = controlsBar.getBoundingClientRect();
-    trim.style.top = (barRect.top - chassisRect.top) + 'px';
-}
-
 window.onload = () => {
     loadPreferences();
-    positionChassisGoldTrim();
     setVuMode(isSpectrumMode ? 'spectrum' : 'vumeter');
     ['rock', 'pop', 'jazz', 'classic', 'live', 'flat'].forEach(name => {
         const btn = document.getElementById('dspBtn_' + name);
