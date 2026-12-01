@@ -33,10 +33,8 @@ body {
 .chassis {
     width: var(--chassis-W);
     height: var(--chassis-H);
-    background:
-        
+    background:  
         url('./img/chassis_b.png') center/cover no-repeat;
-
     border-radius: 4px;
     position: relative;
     box-shadow: 0 50px 100px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(109, 109, 109, 0.6);
