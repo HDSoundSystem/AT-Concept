@@ -1428,6 +1428,7 @@ window.onload = () => {
 
 window.addEventListener('resize', () => {
     if (waveformEnabled && waveformData) drawWaveform();
+    positionChassisGoldTrim();
 });
 
 window.addEventListener('beforeunload', (e) => {
