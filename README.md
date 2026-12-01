@@ -1,9 +1,8 @@
-# Technics High Resolution Audio Player Touch Edition
-<img width="1862" height="733" alt="Capture d’écran 2026-06-15 215803" src="https://github.com/user-attachments/assets/15d2e4b8-f6d1-4068-9b71-13be42f9b9f8" />
-<img width="1869" height="739" alt="Capture d’écran 2026-06-15 215823" src="https://github.com/user-attachments/assets/c0add9cf-feb8-4b91-9331-e03d7568239f" />
+# Audio-Technica HD Audio Player Concept
+
 ---
 
-# 🎧 Technics High Resolution Audio Player Touch Edition
+# 🎧 Audio-Technica HD Audio Player Concept
 
 A web-based progressive audio player (PWA) that emulates the interface, ergonomics, and aesthetics of vintage High-Fidelity hardware. This player integrates advanced audio signal processing via the **Web Audio API** and features high-performance, real-time dynamic visualizers.
 
@@ -49,7 +48,7 @@ The system embeds a dual, switchable spectral analysis module (`AnalyserNode`, `
 * **ID3 Tag Parsing:** Integrated `jsmediatags` library to seamlessly extract and display:
   * Track title, artist name, and album title (automatically formatted in uppercase).
   * Embedded album artwork converted on-the-fly to a Base64 data URL.
-  * If no embedded artwork is found, the default `Technics_cover.webp` placeholder is displayed in both the album art zone and the playlist thumbnails.
+  * If no embedded artwork is found, the default `Audio-Technica_cover.webp` placeholder is displayed in both the album art zone and the playlist thumbnails.
 
 * **Background Metadata Prefetch:** After loading the first track, the player queues remaining tracks for background metadata extraction via a sequential prefetch scheduler, eliminating any loading latency on track change.
 * **Interactive Mini-Playlist:** A side menu drawer to view the current queue, switch instantly to any track, or remove a track with automatic playlist index recalculation.
