@@ -139,6 +139,17 @@ body {
     filter: brightness(0.95);
 }
 
+.class-aa-logo {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 35px;
+    width: auto;
+    margin-top: 20px;
+    filter: drop-shadow(0px 4px 6px rgba(0, 0, 0, 0.3));
+}
+
 .modal-logo {
     position: absolute;
     bottom: 290px;
