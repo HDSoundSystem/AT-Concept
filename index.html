@@ -61,7 +61,7 @@
 
             <div class="screen-zone">
                 <div class="screen" id="mainScreen">
-                    <div id="artworkBg" class="artwork-bg"></div>
+                    <div id="artworkBg" class="artwork-bg active"></div>
                     <div id="topRightIndicators">
                         <div id="dspIndicator" class="ui-indicator"
                             style="display:none;">DSP</div>
@@ -71,7 +71,7 @@
                             +0dB</div>
                         <div id="loudnessIndicator"
                             class="ui-indicator">LOUDNESS</div>
-                        <div id="volumeIndicator" class="ui-indicator">VOLUME
+                        <div id="volumeIndicator" class="ui-indicator" style="display:none;">VOLUME
                             2%</div>
                         <div id="muteIndicator" class="ui-indicator" style="display:none;">MUTE</div>
                         <div id="playStateIndicator" class="ui-indicator"
@@ -131,7 +131,7 @@
                                 style="flex: 2;"
                                 onclick="toggleVuDisplay()">OFF</button>
                             <button id="spectrumToggleBtn"
-                                class="btn-settings-wide" style="flex: 2;"
+                                class="btn-settings-wide active" style="flex: 2;"
                                 onclick="setVuMode('spectrum')">SPECTRUM</button>
                             <button id="vuMeterToggleBtn"
                                 class="btn-settings-wide" style="flex: 2;"
@@ -167,20 +167,10 @@
                         <div class="tone-row">
                             <span class="tone-label">ART BACKGROUND</span>
                             <button id="artBgToggleBtn"
-                                class="btn-settings-wide"
-                                onclick="toggleArtBackground()">OFF</button>
+                                class="btn-settings-wide active"
+                                onclick="toggleArtBackground()">ON</button>
                         </div>
-                        <div class="tone-row">
-                            <span class="tone-label">THEME</span>
-                            <div style="display:flex;gap:6px;flex:1;">
-                                <button id="themeSilverBtn"
-                                    class="btn-settings-wide"
-                                    onclick="setTheme('silver')">SILVER</button>
-                                <button id="themeBlackBtn"
-                                    class="btn-settings-wide active"
-                                    onclick="setTheme('black')">BLACK</button>
-                            </div>
-                        </div>
+                        
                         <div class="tone-row">
                             <span class="tone-label">BACKGROUND COLOR</span>
                             <input type="color" id="appBgColorPicker"
@@ -223,7 +213,7 @@
                                 <div id="trackCounter"
                                     class="track-counter"><i class="fa-solid fa-list-ol meta-icon"></i>0 / 0</div>
 
-                                <div id="vuContainer" class="vu-container">
+                                <div id="vuContainer" class="vu-container spectrum-mode">
                                     <div class="vu-db-labels">
                                         <span>-40</span><span>-30</span><span>-20</span><span>-14</span><span>-10</span><span>-7</span><span>-5</span><span>-3</span><span>-1</span><span>0
                                             dB</span>

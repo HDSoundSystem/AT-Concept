@@ -1,4 +1,4 @@
-const CACHE_NAME = 'Audio-Technica-HD-Concept-v1';
+const CACHE_NAME = 'Audio-Technica-HD-Concept-v2';
 const ASSETS = [
   './',
   './index.html',
