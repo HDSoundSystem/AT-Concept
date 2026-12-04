@@ -1,6 +1,6 @@
 # Audio-Technica HD Audio Player Concept
 
-<img width="1856" height="730" alt="Capture d&#39;écran 2026-12-01 215147" src="https://github.com/user-attachments/assets/b2215726-0ce5-4870-89b0-8b2930312204" />
+<img width="1908" height="780" alt="Capture d&#39;écran 2026-12-04 091430" src="https://github.com/user-attachments/assets/df3a8328-95e9-433b-a996-9923d032d728" />
 
 ---
 
