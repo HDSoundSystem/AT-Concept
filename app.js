@@ -162,8 +162,6 @@ function loadPreferences() {
 
 function updateAppBackground(color) { document.body.style.backgroundColor = color; savePreferences(); }
 
-
-
 let isArtBgActive = true;
 
 function toggleArtBackground() {
@@ -311,8 +309,6 @@ function adjustTone(type, amount) {
     savePreferences();
 }
 
-// DSP Presets
-// bass(lowshelf@100) / mid(peaking@400) / mid2(peaking@1000) / presence(peaking@3500) / air(highshelf@8000)
 const DSP_PRESETS = {
     //        bass(100Hz) mid(400Hz) mid2(1kHz) presence(3.5kHz) air(8kHz)
     flat: { bass: 0, mid: 0, mid2: 0, presence: 0, air: 0 },
@@ -326,23 +322,16 @@ const DSP_PRESETS = {
 function applyDspPreset(preset) {
     currentDspPreset = preset;
     const p = DSP_PRESETS[preset];
-
-    // Les 4 filtres DSP dédiés (mid, mid2, presence, air)
     if (dspMidFilter) dspMidFilter.gain.value = p.mid;
     if (dspMidFilter2) dspMidFilter2.gain.value = p.mid2;
     if (dspPresenceFilter) dspPresenceFilter.gain.value = p.presence;
     if (dspAirFilter) dspAirFilter.gain.value = p.air;
-
-    // Le boost bass du preset s'ajoute au réglage manuel
     if (bassFilter) bassFilter.gain.value = bassGain + p.bass;
-
-    // Mise à jour des boutons DSP
     ['rock', 'pop', 'jazz', 'classic', 'live', 'flat'].forEach(name => {
         const btn = document.getElementById('dspBtn_' + name);
         if (btn) btn.classList.toggle('active', name === preset);
     });
 
-    // Indicateur écran
     const ind = document.getElementById('dspIndicator');
     if (ind) {
         if (preset === 'flat') {

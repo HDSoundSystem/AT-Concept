@@ -1,4 +1,4 @@
-const CACHE_NAME = 'Audio-Technica-HD-Concept-v2';
+const CACHE_NAME = 'Audio-Technica-HD-Concept-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -10,7 +10,6 @@ const ASSETS = [
   './img/AT_black_1.webp',
   './img/AT_cover.webp',
   './img/chassis_b.webp',
-  './img/chassis_w.webp',
   './img/favicon.png'
 ];
 
