@@ -128,7 +128,7 @@ body {
     align-items: center;
     z-index: 20;
     transform: translateX(-5px);
-    transform: translateY(270px);
+    transform: translateY(275px);
     position: relative;
 }
 
